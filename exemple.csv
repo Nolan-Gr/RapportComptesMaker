@@ -1,0 +1,5 @@
+date,type,categorie,libelle,montant,moyen_paiement,num_doc
+2026-08-15,recette,Cotisation,Cotisation membre actif - Jean D.,20.00,Virement,REC-001
+2026-08-20,recette,Contribution supplementaire,Don mensuel +2 CPU / +4 Go RAM,20.00,Virement,REC-002
+2026-09-01,depense,Hebergement,Location serveur dedie septembre,65.00,CB,FAC-001
+2026-09-10,depense,Maintenance,Cable RJ45 et pate thermique,18.90,CB,FAC-002
